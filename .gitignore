@@ -1,0 +1,10 @@
+.DS_Store
+.dart_tool/
+.packages
+.pub-preload-cache/
+.pub/
+build/
+*.jks
+*.keystore
+key.properties
+keystore.properties

@@ -1,0 +1,34 @@
+name: credit_premium
+description: Credit Premium - Personal Utang & Loan Reminder
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^5.1.0
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^4.4.0
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  url_launcher: ^6.2.5
+  local_auth: ^2.1.8
+  intl: ^0.19.0
+  crypto: ^3.0.3
+  just_audio: ^0.9.39
+  flutter_timezone: ^1.0.8
+  table_calendar: ^3.1.2
+  pdf: ^3.10.7
+  path_provider: ^2.1.2
+  share_plus: ^10.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/alarm.wav
+    - assets/sounds/bell.wav
+    - assets/sounds/chime.wav
+    - assets/sounds/phone_ring.wav
+    - assets/sounds/loud_alarm.wav
