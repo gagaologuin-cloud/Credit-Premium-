@@ -1,7 +1,8 @@
 cd /d "C:\Credit App"
 (
 echo name: Build signed AAB
-echo on: workflow_dispatch
+echo on:
+echo   workflow_dispatch:
 echo jobs:
 echo   build:
 echo     runs-on: ubuntu-latest
